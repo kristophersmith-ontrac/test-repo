@@ -160,3 +160,8 @@ div[data-testid="form-banner"] > div.w-\[40\%\].text-label-default.pt-2 {
 div[data-testid="form-banner"] > div.max-h-\[43vh\].language-selection {
   max-height: 52vh !important;
 }
+
+/* Remove bottom margin only from the form banner header row. */
+div[data-testid="form-banner"] > div.card > div.m-4 {
+  margin-bottom: 0 !important;
+}
