@@ -25,7 +25,7 @@ button[button-name="close"] {
 }
 
 .card-body p {
-  font-size: 0.7rem;
+  font-size: 0.55rem;
 }
 .card-body {
   padding: 0.5rem;
@@ -97,7 +97,7 @@ svg[data-icon="comment-dots"] {
 
 .avatar.placeholder > div.bg-neutral-focus.text-neutral-content.rounded-full.w-8.transparent-border-forced-colors {
   background-color: #22ed95 !important;
-  background-image: url("https://kristophersmith-ontrac.github.io/test-repo/ot_logo_favicon.svg") !important;
+  background-image: url("https://img.ontrac.com/ot_logo_favicon.svg") !important;
   background-size: 60% !important;
   background-position: 50% 55% !important;
   background-repeat: no-repeat !important;
@@ -144,4 +144,19 @@ div[data-testid="openView"] footer + div {
 
 div[data-testid="openView"] #typing-parent .pn-typing-indicator {
   color: #ffffff !important;
+}
+
+/* Remove top padding only from the spacer in the form banner area. */
+div[data-testid="form-banner"] > div.pt-6.w-full {
+  padding-top: 0 !important;
+}
+
+/* Remove top padding only from the final spacer in the form banner area. */
+div[data-testid="form-banner"] > div.w-\[40\%\].text-label-default.pt-2 {
+  padding-top: 0 !important;
+}
+
+/* Increase the div's max height containing the form */
+div[data-testid="form-banner"] > div.max-h-\[43vh\].language-selection {
+  max-height: 52vh !important;
 }
