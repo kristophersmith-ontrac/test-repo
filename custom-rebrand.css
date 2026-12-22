@@ -10,6 +10,13 @@ button[button-name="close"]:hover {
   background-color: #1BBB76 !important;
 }
 
+button#minus:active,
+button#headerMenuDropdown:active,
+button[button-name="minus"]:active,
+button[button-name="close"]:active {
+  background-color: #18A669 !important;
+}
+
 button#minus,
 button#headerMenuDropdown,
 button[button-name="minus"],
