@@ -1,6 +1,5 @@
-/* Apply Aptos across this chat experience only. */
-div[data-testid="openView"],
-div[data-testid="openView"] * {
+/* Apply Aptos font globally */
+html, body, body * {
   font-family: Aptos, "Segoe UI", Arial, sans-serif !important;
 }
 
@@ -18,9 +17,8 @@ button[button-name="close"] {
   color: #231F20 !important;
 }
 
-/* Header center title (e.g., "OnTrac") */
-header[data-testid="header"] > div.text-white.grow.justify-center,
-header[data-testid="header"] > div.text-white.grow.justify-center span {
+/* Title (e.g., "OnTrac") */
+.f9-header__title {
   color: #231F20 !important;
 }
 
@@ -97,7 +95,7 @@ svg[data-icon="comment-dots"] {
 
 .avatar.placeholder > div.bg-neutral-focus.text-neutral-content.rounded-full.w-8.transparent-border-forced-colors {
   background-color: #22ed95 !important;
-  background-image: url("https://kristophersmith-ontrac.github.io/test-repo/ot_logo_favicon.svg") !important;
+  background-image: url("https://img.ontrac.com/ot_logo_favicon.svg") !important;
   background-size: 60% !important;
   background-position: 50% 55% !important;
   background-repeat: no-repeat !important;
