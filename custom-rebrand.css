@@ -20,6 +20,8 @@ button[button-name="close"] {
 /* Title (e.g., "OnTrac") */
 .f9-header__title {
   color: #231F20 !important;
+  font-weight: bold !important;
+  line-height: 24px !important;
 }
 
 .card-body p {
