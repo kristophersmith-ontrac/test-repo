@@ -94,12 +94,6 @@ svg[data-icon="comment-dots"] {
   color: #F94E32 !important;
 }
 
-/* Adjust send button size and position */
-.pn-msg-input__send #send-div.btn-circle.btn-sm {
-  width: 1.5rem !important;
-  height: 1.5rem !important;
-}
-
 .root .pn-msg-input__send {
   bottom: 5px !important;
 }
@@ -108,7 +102,7 @@ svg[data-icon="comment-dots"] {
 .pn-msg-input__send #send-div.btn-outline:hover,
 .pn-msg-input__send #send-div.btn-outline.btn-active {
   border: none !important;
-  background-color: #FA5A3A !important;
+  background-color: transparent !important;
   color: #ffffff !important;
 }
 
