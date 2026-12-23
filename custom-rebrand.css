@@ -180,7 +180,7 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 
 .pn-msg-input__icons:focus-visible {
   outline: 2px solid #005a9c !important;
-  outline-offset: -2px;
+  outline-offset: -2px !important;
 }
 
 /* Use a rounded-square focus ring for the Clear button without obscuring its icon. */
@@ -193,5 +193,5 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 /* Keep the emoji focus ring inside the picker so its edge isn't clipped. */
 .epr_jkst5z:focus-visible {
   outline: 2px solid #005a9c !important;
-  outline-offset: -2px;
+  outline-offset: -2px !important;
 }
