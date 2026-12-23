@@ -96,6 +96,7 @@ svg[data-icon="comment-dots"] {
 
 .root .pn-msg-input__send {
   bottom: 5px !important;
+  right: 13px !important;
 }
 
 /* Match btn-outline hover/active treatment to the custom orange send button. */
