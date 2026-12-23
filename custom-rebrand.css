@@ -177,3 +177,13 @@ div[data-testid="form-banner"] > div.max-h-\[43vh\].language-selection {
 div[data-testid="form-banner"] > div.card > div.m-4 {
   margin-bottom: 0 !important;
 }
+
+/* Keep the Clear button's keyboard focus visible against its #f6f6f6 surface. */
+.epr_-7mgpwf:focus {
+  background-color: #005a9c !important;
+}
+
+/* Keep emoji-button keyboard focus visible against its white surface. */
+.epr_jkst5z:focus {
+    background-color: #005a9c !important;
+}
