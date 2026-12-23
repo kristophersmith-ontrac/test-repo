@@ -94,12 +94,33 @@ svg[data-icon="comment-dots"] {
   color: #F94E32 !important;
 }
 
-/* Match btn-outline hover/active treatment to the custom orange send button. */
-.pn-msg-input__send #send-div.btn-outline:hover,
-.pn-msg-input__send #send-div.btn-outline.btn-active {
-  border-color: #FA5A3A !important;
-  background-color: #FA5A3A !important;
+/* Adjust send button size and position */
+.pn-msg-input__send #send-div.btn-circle.btn-sm {
+  width: 1.5rem !important;
+  height: 1.5rem !important;
+  bottom: 6px !important;
+  border: none !important;
+}
+
+/* Darken the send button on hover and further while active. */
+.pn-msg-input__send #send-div.btn-outline:hover {
+  background-color: #C73E28 !important;
   color: #ffffff !important;
+}
+
+.pn-msg-input__send #send-div.btn-outline:hover svg rect {
+  fill: #C73E28 !important;
+}
+
+.pn-msg-input__send #send-div.btn-outline:active,
+.pn-msg-input__send #send-div.btn-outline.btn-active {
+  background-color: #AE3723 !important;
+  color: #ffffff !important;
+}
+
+.pn-msg-input__send #send-div.btn-outline:active svg rect,
+.pn-msg-input__send #send-div.btn-outline.btn-active svg rect {
+  fill: #AE3723 !important;
 }
 
 .avatar.placeholder > div.bg-neutral-focus.text-neutral-content.rounded-full.w-8.transparent-border-forced-colors {
