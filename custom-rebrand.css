@@ -178,9 +178,9 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
   margin-bottom: 0 !important;
 }
 
-.pn-msg-input__icons:focus-visible {
+.pn-msg-input__emoji-toggle:focus-visible {
   outline: 2px solid #005a9c !important;
-  outline-offset: -2px !important;
+  outline-offset: -1px !important;
 }
 
 /* Use a rounded-square focus ring for the Clear button without obscuring its icon. */
