@@ -178,12 +178,14 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
   margin-bottom: 0 !important;
 }
 
-/* Keep the Clear button's keyboard focus visible against its #f6f6f6 surface. */
-.epr_-7mgpwf:focus {
-  background-color: #005a9c !important;
+/* Use an outer ring for the Clear button so its icon remains unobscured. */
+.epr_-7mgpwf:focus-visible {
+  outline: 2px solid #005a9c !important;
+  outline-offset: 2px;
 }
 
-/* Keep emoji-button keyboard focus visible against its white surface. */
-.epr_jkst5z:focus {
-    background-color: #005a9c !important;
+/* Use an outer ring for emoji buttons without obscuring the emoji. */
+.epr_jkst5z:focus-visible {
+  outline: 2px solid #005a9c !important;
+  outline-offset: 1px;
 }
