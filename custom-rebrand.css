@@ -178,14 +178,20 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
   margin-bottom: 0 !important;
 }
 
-/* Use an outer ring for the Clear button so its icon remains unobscured. */
-.epr_-7mgpwf:focus-visible {
+.pn-msg-input__icons:focus-visible {
   outline: 2px solid #005a9c !important;
-  outline-offset: 2px;
+  outline-offset: -2px;
 }
 
-/* Use an outer ring for emoji buttons without obscuring the emoji. */
+/* Use a rounded-square focus ring for the Clear button without obscuring its icon. */
+.epr_-7mgpwf:focus-visible {
+  outline: 2px solid #005a9c !important;
+  outline-offset: -1px;
+  border-radius: 6px !important;
+}
+
+/* Keep the emoji focus ring inside the picker so its edge isn't clipped. */
 .epr_jkst5z:focus-visible {
   outline: 2px solid #005a9c !important;
-  outline-offset: 1px;
+  outline-offset: -2px;
 }
