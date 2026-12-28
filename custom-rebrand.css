@@ -24,15 +24,13 @@ button[button-name="close"] {
   color: #231F20 !important;
 }
 
-button#minus,
-button[button-name="minus"] {
+button#minus {
   width: 44px !important;
   height: 44px !important;
   min-height: 44px !important;
 }
 
-button#minus svg,
-button[button-name="minus"] svg {
+button#minus svg {
   width: 16px !important;
   height: 16px !important;
 }
