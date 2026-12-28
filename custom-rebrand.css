@@ -197,7 +197,10 @@ outer outline. */
 #minus:focus-visible,
 #headerMenuDropdown:focus-visible,
 button[button-name="minus"]:focus-visible,
-button[button-name="close"]:focus-visible {
+button[button-name="close"]:focus-visible,
+button[aria-label="Add an emoji"]:focus-visible,
+.pn-msg-input__send:focus-visible
+{
     outline: 2px solid transparent;
     outline-offset: 5px;
     box-shadow: 0 0 0 2px #fff, 0 0 0 5px #231F20 !important;
