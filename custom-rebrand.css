@@ -231,7 +231,7 @@ button[aria-label="Add an emoji"]:focus-visible {
 /* Add padding message list scrolling container so increased font size doesn't
 hide action buttons. */
 .pn-msg-list-scroller {
-    padding-bottom: 55px;
+    padding-bottom: 8px;
 }
 
 /* Hide Welcome! title to make more room for legal text */
