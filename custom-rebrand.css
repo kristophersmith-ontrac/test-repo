@@ -242,7 +242,6 @@ h4.card-title {
 }
 
 /* Reduce negative margin top for div containing the form */
-.root .mt-\[-35vh\] {
-  margin-top: -28vh !important;
+.language-selection {
+  margin-top: 0 !important;
 }
-
