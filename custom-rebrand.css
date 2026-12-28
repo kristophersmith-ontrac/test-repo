@@ -240,3 +240,9 @@ h4.card-title {
     overflow-y: auto !important;
     overflow-x: hidden !important;
 }
+
+/* Reduce negative margin top for div containing the form */
+.root .mt-\[-35vh\] {
+  margin-top: -28vh !important;
+}
+
