@@ -28,6 +28,9 @@ button#minus,
 button[button-name="minus"] {
   width: 44px !important;
   height: 44px !important;
+  box-sizing: border-box !important;
+  padding: 0 !important;
+  border-radius: 50% !important;
 }
 
 button#minus svg,
