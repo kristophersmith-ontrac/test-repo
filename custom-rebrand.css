@@ -49,8 +49,9 @@ button[button-name="minus"] svg {
 }
 
 .card-body {
-  padding: 0.5rem;
+  padding: 0rem !important;
 }
+
 .card {
   padding-bottom: 40vh;
 }
