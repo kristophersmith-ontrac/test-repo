@@ -30,11 +30,11 @@ button[button-name="close"] {
   font-weight: bold !important;
   line-height: 24px !important;
 }
-/*
+
 .card-body p {
   font-size: 0.7rem;
 }
-*/
+
 .card-body {
   padding: 0.5rem;
 }
