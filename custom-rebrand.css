@@ -211,3 +211,9 @@ button[aria-label="Add an emoji"]:focus-visible {
     box-shadow: inset 0 0 0 2px #fff, inset 0 0 0 4px #231F20 !important;
 }
 
+/* Add padding message list scrolling container so increased font size doesn't
+hide action buttons. */
+.pn-msg-list-scroller {
+    padding-bottom: 55px;
+}
+
