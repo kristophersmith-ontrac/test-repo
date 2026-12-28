@@ -37,6 +37,10 @@ button[button-name="minus"] svg {
   height: 16px !important;
 }
 
+div[data-testid="form-banner"] > div.card > div.m-4 {
+  margin: 8px !important;
+}
+
 /* Title (e.g., "OnTrac") */
 .f9-header__title {
   color: #231F20 !important;
