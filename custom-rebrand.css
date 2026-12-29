@@ -275,7 +275,7 @@ div[data-testid="openView"] .f9-composer > footer {
   flex: 0 0 auto !important;
 }
 
-/* Emoji picker zoom fixes */
+/* Emoji picker page zoom / font size increase fixes */
 .pn-msg-input__emoji-picker {
   position: fixed !important;
   top: auto !important;
