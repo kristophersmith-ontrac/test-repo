@@ -267,7 +267,7 @@ h4.card-title {
   border-radius: 0 0 50% 50%;
 } */
 
-.f9-panel__surface .fn-open-view::before {
+.f9-panel__surface.fn-open-view::before {
   content: "";
   position: absolute;
   top: 0;
