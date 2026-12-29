@@ -258,18 +258,15 @@ h4.card-title {
   border-radius: 8px 8px 10px 10px!important;
 }
 
-/* Reserve the composer's actual height below the conversation. */
-/*
+/* Reserve the composer's actual height below the conversation.
+Some of these could be deleted. */
 div[data-testid="openView"] > .f9-panel__surface > .f9-composer {
   position: static !important;
   flex: 0 0 auto !important;
 }
-
 div[data-testid="openView"] > .f9-panel__surface > header {
   flex-shrink: 0 !important;
 }
-
-/* Give the conversation only the remaining space. */
 div[data-testid="openView"] > .f9-panel__surface > main.f9-body {
   height: auto !important;
   flex: 1 1 0 !important;
@@ -277,13 +274,10 @@ div[data-testid="openView"] > .f9-panel__surface > main.f9-body {
   justify-content: flex-start !important;
   overflow: hidden !important;
 }
-
 div[data-testid="openView"] main.f9-body .pn-msg-list {
   height: 100% !important;
   min-height: 0 !important;
 }
-*/
-
 div[data-testid="openView"] .f9-composer > footer {
   height: auto !important;
   flex: 0 0 auto !important;
