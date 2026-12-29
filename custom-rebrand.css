@@ -247,7 +247,14 @@ h4.card-title {
     overflow-x: hidden !important;
 }
 
-/* Overwrite negative margin top for the form container */
+/* Overwrite border-radius for green section in first screen */
+.banner {
+  border-radius: 10px 10px 8px 8px !important;
+}
+
+/* Overwrite negative margin top and border-radius for the form container */
 .language-selection {
   margin-top: 1.6vh !important;
+  border-radius: 8px 8px 10px 10px!important;
 }
+
