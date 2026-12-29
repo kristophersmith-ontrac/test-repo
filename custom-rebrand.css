@@ -253,7 +253,6 @@ h4.card-title {
 main::before {
   content: "";
   position: absolute;
-  z-index: -1;
   top: 0;
   left: -50%;
   width: 200%;
