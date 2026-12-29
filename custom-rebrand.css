@@ -63,6 +63,7 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 /* Remove background from div with legal text */
 .buRkYc {
   background: #22ed95 !important;
+  min-height: 0 !important;
 }
 
 p.text-white {
