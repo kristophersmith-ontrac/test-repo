@@ -250,8 +250,7 @@ h4.card-title {
   border-radius: 8px 8px 10px 10px!important;
 }
 
-/* Reserve the composer's actual height below the conversation.
-Some of these could be deleted. */
+/* Actions buttons in conversation view page zoom / font size increases fixes */
 div[data-testid="openView"] > .f9-panel__surface > .f9-composer {
   position: static !important;
   flex: 0 0 auto !important;
