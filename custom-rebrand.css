@@ -281,3 +281,9 @@ div[data-testid="openView"] main.f9-body .pn-msg-list {
   height: 100% !important;
   min-height: 0 !important;
 }
+
+div[data-testid="openView"] .f9-composer > footer {
+  height: auto !important;
+  flex: 0 0 auto !important;
+}
+
