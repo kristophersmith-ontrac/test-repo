@@ -285,31 +285,32 @@ div[data-testid="openView"] .f9-composer > footer {
 
 /* Emoji picker zoom fixes */
 .pn-msg-input__emoji-picker {
+  position: fixed !important;
+  top: auto !important;
   left: auto !important;
   right: 8px !important;
   bottom: 28px !important;
   width: 350px !important;
   max-width: calc(100vw - 16px) !important;
-  height: auto !important;
+  height: min(450px, calc(100vh - 36px)) !important;
+  height: min(450px, calc(100dvh - 36px)) !important;
+  min-height: 0 !important;
+  z-index: 2 !important;
 }
 
 .pn-msg-input__emoji-picker .EmojiPickerReact {
+  box-sizing: border-box !important;
   width: 100% !important;
-  max-height: calc(100vh - 36px) !important;
-  max-height: calc(100dvh - 36px) !important;
+  height: 100% !important;
+  min-height: 0 !important;
+  max-height: 100% !important;
 }
 
 .pn-msg-input__emoji-picker .epr-header {
-  flex-shrink: 0;
+  flex-shrink: 0 !important;
 }
 
 .pn-msg-input__emoji-picker .epr-body {
-  min-height: 0;
-  overflow-y: auto;
-}
-
-.pn-msg-input__emoji-picker,
-.pn-msg-input__emoji-picker .EmojiPickerReact {
   min-height: 0 !important;
+  overflow-y: auto !important;
 }
-
