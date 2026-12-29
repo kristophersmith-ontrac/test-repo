@@ -62,6 +62,7 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 
 /* Remove background from div with legal text */
 .buRkYc {
+  background: inherit !important;
   min-height: unset !important;
 }
 
