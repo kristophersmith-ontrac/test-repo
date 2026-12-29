@@ -54,12 +54,6 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
   padding: 0 0.5rem 0.5rem 0.5rem !important;
 }
 
-/*
-.card {
-  padding-bottom: 40vh;
-}
-*/
-
 /* Remove background from div with legal text */
 .buRkYc {
   background: #22ed95 !important;
