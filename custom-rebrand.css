@@ -283,3 +283,27 @@ div[data-testid="openView"] .f9-composer > footer {
   flex: 0 0 auto !important;
 }
 
+/* Emoji picker zoom fixes */
+.pn-msg-input__emoji-picker {
+  left: auto !important;
+  right: 8px !important;
+  bottom: 28px !important;
+  width: 350px !important;
+  max-width: calc(100vw - 16px) !important;
+  height: auto !important;
+}
+
+.pn-msg-input__emoji-picker .EmojiPickerReact {
+  width: 100% !important;
+  max-height: calc(100vh - 36px) !important;
+  max-height: calc(100dvh - 36px) !important;
+}
+
+.pn-msg-input__emoji-picker .epr-header {
+  flex-shrink: 0;
+}
+
+.pn-msg-input__emoji-picker .epr-body {
+  min-height: 0;
+  overflow-y: auto;
+}
