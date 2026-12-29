@@ -62,19 +62,15 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 
 /* Remove background from div with legal text */
 .buRkYc {
-  background: none !important;
+  background: #22ed95 !important;
 }
 
 p.text-white {
-  color: #104C2C !important;
-}
-
-h4.text-white {
-  color: #104C2C !important;
+  color: #231F20 !important;
 }
 
 .text-label-default {
-  color: #104C2C !important;
+  color: #231F20 !important;
 }
 
 /* Ended-session status line: "Your chat session has ended." */
