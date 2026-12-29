@@ -51,7 +51,7 @@ div[data-testid="form-banner"] > div.card > div.m-4 {
 }
 
 .card-body {
-  padding: 0 0.5rem 0 0.5rem !important;
+  padding: 0 0.5rem 0.5rem 0.5rem !important;
 }
 
 /*
