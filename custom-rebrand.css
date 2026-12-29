@@ -247,7 +247,7 @@ h4.card-title {
     overflow-x: hidden !important;
 }
 
-/* Reduce negative margin top for div containing the form */
+/* Overwrite negative margin top for the form container */
 .language-selection {
-  margin-top: 0 !important;
+  margin-top: 1.6vh !important;
 }
