@@ -307,3 +307,9 @@ div[data-testid="openView"] .f9-composer > footer {
   min-height: 0;
   overflow-y: auto;
 }
+
+.pn-msg-input__emoji-picker,
+.pn-msg-input__emoji-picker .EmojiPickerReact {
+  min-height: 0 !important;
+}
+
