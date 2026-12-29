@@ -243,7 +243,7 @@ h4.card-title {
 
 /* Make legal text scrollable if it overflows its container. */
 .banner .card-body {
-    max-height: 35vh !important;
+    max-height: none !important;
     overflow-y: auto !important;
     overflow-x: hidden !important;
 }
