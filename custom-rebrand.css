@@ -249,3 +249,18 @@ h4.card-title {
 .language-selection {
   margin-top: 0 !important;
 }
+
+.chat_container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  height: 90%;
+
+  background: radial-gradient(
+    204.11% 84.58% at 43.02% -19.59%,
+    rgb(40, 243, 155) 0%,
+    rgb(34, 237, 149) 100%
+  );
+
+  clip-path: ellipse(100% 100% at 50% 0%);
+}
