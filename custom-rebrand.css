@@ -250,7 +250,7 @@ h4.card-title {
   margin-top: 0 !important;
 }
 
-.chat_container::before {
+main::before {
   content: "";
   position: absolute;
   inset: 0;
