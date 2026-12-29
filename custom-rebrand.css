@@ -253,7 +253,10 @@ h4.card-title {
 main::before {
   content: "";
   position: absolute;
-  inset: 0;
+  z-index: -1;
+  top: 0;
+  left: -50%;
+  width: 200%;
   height: 90%;
 
   background: radial-gradient(
@@ -262,5 +265,5 @@ main::before {
     rgb(34, 237, 149) 100%
   );
 
-  clip-path: ellipse(100% 100% at 50% 0%);
+  border-radius: 0 0 50% 50%;
 }
