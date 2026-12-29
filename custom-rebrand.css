@@ -289,7 +289,6 @@ div[data-testid="openView"] .f9-composer > footer {
   min-height: 0 !important;
   z-index: 2 !important;
 }
-/*
 .pn-msg-input__emoji-picker .EmojiPickerReact {
   box-sizing: border-box !important;
   width: 100% !important;
@@ -297,14 +296,10 @@ div[data-testid="openView"] .f9-composer > footer {
   min-height: 0 !important;
   max-height: 100% !important;
 }
-
 .pn-msg-input__emoji-picker .epr-header {
   flex-shrink: 0 !important;
 }
-
 .pn-msg-input__emoji-picker .epr-body {
   min-height: 0 !important;
   overflow-y: auto !important;
 }
-*/
-
