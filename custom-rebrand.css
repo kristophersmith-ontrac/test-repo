@@ -250,6 +250,7 @@ h4.card-title {
   margin-top: 0 !important;
 }
 
+/*
 main::before {
   content: "";
   position: absolute;
@@ -266,8 +267,8 @@ main::before {
 
   border-radius: 0 0 50% 50%;
 }
+*/
 
-/*
 .f9-panel.fn-open-view::before {
   content: "";
   position: absolute;
@@ -284,7 +285,6 @@ main::before {
 
   border-radius: 0 0 50% 50%;
 }
-*/
 
 .f9-header__title {
   z-index: 0;
