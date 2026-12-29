@@ -250,7 +250,7 @@ h4.card-title {
   margin-top: 0 !important;
 }
 
-/* main::before {
+main::before {
   content: "";
   position: absolute;
   top: 0;
@@ -265,8 +265,9 @@ h4.card-title {
   );
 
   border-radius: 0 0 50% 50%;
-} */
+}
 
+/*
 .f9-panel.fn-open-view::before {
   content: "";
   position: absolute;
@@ -282,4 +283,9 @@ h4.card-title {
   );
 
   border-radius: 0 0 50% 50%;
+}
+*/
+
+.f9-header__title {
+  z-index: 0;
 }
