@@ -250,7 +250,24 @@ h4.card-title {
   margin-top: 0 !important;
 }
 
-main::before {
+/* main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 93%;
+
+  background: radial-gradient(
+    204.11% 84.58% at 43.02% -19.59%,
+    rgb(40, 243, 155) 0%,
+    rgb(34, 237, 149) 100%
+  );
+
+  border-radius: 0 0 50% 50%;
+} */
+
+.fn-open-view::before {
   content: "";
   position: absolute;
   top: 0;
